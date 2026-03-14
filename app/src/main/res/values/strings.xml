@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">ReciepeApp</string>
+    <string name="appbar_scrolling_view_behavior">com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior</string>
+    <string name="todo">TODO</string>
+    <string name="get_started">Get Started</string>
+    <string name="all_recipes">All Recipes</string>
+    <string name="category_name">Category Name</string>
+    <string name="dish_name">Dish Name</string>
+    <string name="content_description_dish_image">Dish or category image</string>
+    <string name="content_description_back">Back</string>
+    <string name="content_description_fav">Favourite</string>
+    <string name="content_description_time_icon">Time</string>
+</resources>

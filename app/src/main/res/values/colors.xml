@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="yellow">#FFFF00</color>
+    <color name="brown">#964B00</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="Green">#6AB565</color>
+    <color name="DarkGreen">#008000</color>
+    <color name="gray">#f5f5f5</color>
+    <color name="hintTextColor">#787878</color>
+    <!-- Fully transparent color -->
+    <color name="transparent">#00000000</color>
+    <color name="colorAccent">#008000</color>
+</resources>
